@@ -442,7 +442,7 @@ elif marker == "C":
 
     st.markdown("### What the information icon means")
     st.write(
-        "The filter image above shows the small **i** information icon beside each service. "
+        "The filter image above shows the lowercase **i** information icon beside each service."
         "Use it when you want a short explanation for each service category before deciding whether to turn a filter on."
     )
 
@@ -544,7 +544,7 @@ elif marker == "E":
     st.markdown("### Understanding the shaded distance area")
     image(
         "location_actual_5_miles.png",
-        "Actual map example after increasing the distance to 5 miles.",
+        "Sample map after increasing the distance to 5 miles.",
     )
 
     step(
@@ -573,7 +573,7 @@ elif marker == "E":
     with left:
         image(
             "location_clear_actual.png",
-            "Actual Clear control shown in the Location panel.",
+            "Clear control shown in the Location panel.",
             width=360,
         )
     with right:
@@ -717,7 +717,7 @@ elif marker == "H":
 
     st.markdown(
         '<div class="callout"><strong>If you do not need a PDF:</strong> '
-        'Leave the PDF section collapsed and scroll down to read the service-center details on screen.</div>',
+        'Leave the PDF section collapsed and scroll down to read the service-center details on the screen.</div>',
         unsafe_allow_html=True,
     )
 
